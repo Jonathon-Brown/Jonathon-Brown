@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 150" width="282" height="150" role="img" aria-labelledby="t"><title id="t">Drop a blue ball</title>
+<style>@keyframes hop{0%,60%{transform:translate(0,0);animation-timing-function:cubic-bezier(.333,.667,.667,1)}62.2%{transform:translate(0,-11px);animation-timing-function:cubic-bezier(.333,0,.667,.333)}64.4%{transform:translate(0,0);animation-timing-function:cubic-bezier(.333,.667,.667,1)}65.7%{transform:translate(0,-3.4px);animation-timing-function:cubic-bezier(.333,0,.667,.333)}67%,100%{transform:translate(0,0)}}
+@keyframes pool{0%,60%,64.4%,67%,100%{opacity:1}62.2%{opacity:.5}65.7%{opacity:.85}}
+.hop{animation:hop 6s linear 0.00s infinite}.pool{animation:pool 6s linear 0.00s infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<radialGradient id="body" cx=".4" cy=".34" r=".74" fx=".33" fy=".2"><stop stop-color="#CFE9FF"/><stop offset=".16" stop-color="#5FB2FF"/><stop offset=".46" stop-color="#298AF0"/><stop offset=".76" stop-color="#1462BC"/><stop offset="1" stop-color="#0A3A78"/></radialGradient>
+<radialGradient id="through" cx=".66" cy=".8" r=".42"><stop stop-color="#CFE9FF" stop-opacity=".85"/><stop offset=".45" stop-color="#5FB2FF" stop-opacity=".5"/><stop offset="1" stop-color="#5FB2FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="edge"><stop offset=".82" stop-color="#0A3A78" stop-opacity="0"/><stop offset="1" stop-color="#0A3A78" stop-opacity=".6"/></radialGradient>
+<linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".96"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+<radialGradient id="pool"><stop stop-color="#0A3A78" stop-opacity=".75"/><stop offset=".35" stop-color="#298AF0" stop-opacity=".5"/><stop offset="1" stop-color="#298AF0" stop-opacity="0"/></radialGradient>
+<radialGradient id="room" cx=".5" cy=".5" r=".62"><stop stop-color="#298AF0" stop-opacity=".2"/><stop offset="1" stop-color="#298AF0" stop-opacity=".05"/></radialGradient>
+<linearGradient id="frame" x2="0" y2="1"><stop stop-color="#5FB2FF" stop-opacity=".75"/><stop offset="1" stop-color="#298AF0" stop-opacity=".45"/></linearGradient>
+<filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".7"/></filter>
+<path id="c101" d="M338 12Q244 12 178 -18Q113 -47 78 -108Q43 -169 43 -263Q43 -357 78 -418Q112 -479 177 -509Q242 -539 335 -539Q426 -539 488 -510Q551 -480 583 -421Q615 -362 615 -272V-231H187Q189 -183 206 -152Q224 -121 258 -106Q291 -92 340 -92Q363 -92 386 -98Q410 -103 430 -114Q449 -126 461 -143Q473 -160 475 -184H613Q613 -138 594 -102Q574 -65 538 -40Q502 -15 451 -2Q400 12 338 12ZM188 -321H470Q470 -350 460 -372Q450 -393 432 -407Q414 -421 390 -428Q365 -434 337 -434Q293 -434 261 -422Q229 -409 211 -384Q193 -358 188 -321Z"/><path id="c108" d="M67 0V-724H206V0Z"/><path id="c117" d="M261 12Q167 12 115 -36Q63 -83 63 -187V-527H202V-210Q202 -181 210 -160Q217 -140 232 -128Q246 -115 266 -110Q287 -104 312 -104Q350 -104 381 -120Q412 -137 431 -166Q450 -195 450 -233V-527H588V0H475L465 -80H457Q434 -49 403 -28Q372 -8 336 2Q300 12 261 12Z"/><path id="c66" d="M85 0V-687H542Q597 -687 640 -666Q684 -644 710 -606Q735 -568 735 -517Q735 -477 720 -445Q704 -413 678 -392Q653 -371 621 -360V-356Q659 -348 689 -326Q719 -304 736 -269Q753 -234 753 -188Q753 -125 725 -84Q697 -42 650 -21Q602 0 543 0ZM235 -123H512Q550 -123 574 -144Q599 -164 599 -207Q599 -232 588 -251Q578 -270 558 -280Q537 -291 506 -291H235ZM235 -410H495Q523 -410 542 -420Q561 -430 570 -448Q580 -465 580 -486Q580 -525 558 -544Q536 -564 501 -564H235Z"/>
+</defs>
+<rect x="7" y="4" width="268" height="142" rx="20" fill="url(#room)" stroke="url(#frame)" stroke-width="2"/>
+<ellipse class="pool" cx="141" cy="89" rx="62" ry="9" fill="url(#pool)"/>
+<g class="hop"><g transform="translate(141 53)scale(.92)">
+<circle r="37" fill="url(#body)"/><circle r="37" fill="url(#through)"/><circle r="37" fill="url(#edge)"/>
+<path d="M-26 -13C-23 -27 -9 -33 5 -31C11 -30 11 -26 5 -24C-6 -21 -14 -16 -19 -8C-22 -4 -27 -7 -26 -13Z" fill="url(#shine)" filter="url(#blur)"/>
+<circle cx="19" cy="-20" r="2.6" fill="#fff" opacity=".7" filter="url(#blur)"/>
+</g></g>
+<g fill="#2079DA" transform="translate(96.8 129)scale(0.037)"><use href="#c66" x="0"/><use href="#c108" x="803"/><use href="#c117" x="1076"/><use href="#c101" x="1731"/></g>
+</svg>

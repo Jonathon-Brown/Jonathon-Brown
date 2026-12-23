@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 150" width="282" height="150" role="img" aria-labelledby="t"><title id="t">Drop a green ball</title>
+<style>@keyframes hop{0%,60%{transform:translate(0,0);animation-timing-function:cubic-bezier(.333,.667,.667,1)}62.2%{transform:translate(0,-11px);animation-timing-function:cubic-bezier(.333,0,.667,.333)}64.4%{transform:translate(0,0);animation-timing-function:cubic-bezier(.333,.667,.667,1)}65.7%{transform:translate(0,-3.4px);animation-timing-function:cubic-bezier(.333,0,.667,.333)}67%,100%{transform:translate(0,0)}}
+@keyframes pool{0%,60%,64.4%,67%,100%{opacity:1}62.2%{opacity:.5}65.7%{opacity:.85}}
+.hop{animation:hop 6s linear 0.22s infinite}.pool{animation:pool 6s linear 0.22s infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<radialGradient id="body" cx=".4" cy=".34" r=".74" fx=".33" fy=".2"><stop stop-color="#DDFBE9"/><stop offset=".16" stop-color="#63DBA0"/><stop offset=".46" stop-color="#22A06B"/><stop offset=".76" stop-color="#157A51"/><stop offset="1" stop-color="#0A5236"/></radialGradient>
+<radialGradient id="through" cx=".66" cy=".8" r=".42"><stop stop-color="#DDFBE9" stop-opacity=".85"/><stop offset=".45" stop-color="#63DBA0" stop-opacity=".5"/><stop offset="1" stop-color="#63DBA0" stop-opacity="0"/></radialGradient>
+<radialGradient id="edge"><stop offset=".82" stop-color="#0A5236" stop-opacity="0"/><stop offset="1" stop-color="#0A5236" stop-opacity=".6"/></radialGradient>
+<linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".96"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+<radialGradient id="pool"><stop stop-color="#0A5236" stop-opacity=".75"/><stop offset=".35" stop-color="#22A06B" stop-opacity=".5"/><stop offset="1" stop-color="#22A06B" stop-opacity="0"/></radialGradient>
+<radialGradient id="room" cx=".5" cy=".5" r=".62"><stop stop-color="#22A06B" stop-opacity=".2"/><stop offset="1" stop-color="#22A06B" stop-opacity=".05"/></radialGradient>
+<linearGradient id="frame" x2="0" y2="1"><stop stop-color="#63DBA0" stop-opacity=".75"/><stop offset="1" stop-color="#22A06B" stop-opacity=".45"/></linearGradient>
+<filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".7"/></filter>
+<path id="c101" d="M338 12Q244 12 178 -18Q113 -47 78 -108Q43 -169 43 -263Q43 -357 78 -418Q112 -479 177 -509Q242 -539 335 -539Q426 -539 488 -510Q551 -480 583 -421Q615 -362 615 -272V-231H187Q189 -183 206 -152Q224 -121 258 -106Q291 -92 340 -92Q363 -92 386 -98Q410 -103 430 -114Q449 -126 461 -143Q473 -160 475 -184H613Q613 -138 594 -102Q574 -65 538 -40Q502 -15 451 -2Q400 12 338 12ZM188 -321H470Q470 -350 460 -372Q450 -393 432 -407Q414 -421 390 -428Q365 -434 337 -434Q293 -434 261 -422Q229 -409 211 -384Q193 -358 188 -321Z"/><path id="c110" d="M67 0V-527H180L191 -447H199Q222 -478 253 -498Q284 -519 320 -529Q356 -539 395 -539Q458 -539 502 -518Q546 -497 569 -453Q592 -409 592 -340V0H453V-316Q453 -346 446 -366Q438 -387 424 -400Q409 -412 388 -418Q368 -423 343 -423Q306 -423 274 -406Q243 -390 224 -361Q206 -332 206 -293V0Z"/><path id="c114" d="M67 0V-527H180L191 -439H198Q210 -466 228 -489Q246 -512 274 -526Q301 -539 336 -539Q354 -539 370 -536Q385 -533 396 -529V-406H340Q305 -406 280 -395Q254 -384 238 -364Q221 -344 214 -318Q206 -291 206 -259V0Z"/><path id="c71" d="M433 12Q249 12 154 -75Q58 -162 58 -343Q58 -462 106 -541Q153 -620 242 -660Q332 -699 457 -699Q535 -699 602 -684Q669 -668 718 -637Q768 -606 796 -558Q823 -511 823 -447H673Q673 -480 656 -504Q639 -529 610 -544Q580 -560 542 -568Q505 -575 463 -575Q405 -575 358 -562Q312 -549 280 -522Q247 -494 230 -452Q213 -411 213 -356V-331Q213 -254 240 -206Q268 -157 320 -134Q373 -112 448 -112Q520 -112 570 -128Q621 -145 648 -176Q675 -208 675 -253V-260H435V-377H824V0H727L712 -82Q679 -49 636 -28Q594 -8 543 2Q492 12 433 12Z"/>
+</defs>
+<rect x="7" y="4" width="268" height="142" rx="20" fill="url(#room)" stroke="url(#frame)" stroke-width="2"/>
+<ellipse class="pool" cx="141" cy="89" rx="62" ry="9" fill="url(#pool)"/>
+<g class="hop"><g transform="translate(141 53)scale(.92)">
+<circle r="37" fill="url(#body)"/><circle r="37" fill="url(#through)"/><circle r="37" fill="url(#edge)"/>
+<path d="M-26 -13C-23 -27 -9 -33 5 -31C11 -30 11 -26 5 -24C-6 -21 -14 -16 -19 -8C-22 -4 -27 -7 -26 -13Z" fill="url(#shine)" filter="url(#blur)"/>
+<circle cx="19" cy="-20" r="2.6" fill="#fff" opacity=".7" filter="url(#blur)"/>
+</g></g>
+<g fill="#1A8A5C" transform="translate(80.5 129)scale(0.037)"><use href="#c71" x="0"/><use href="#c114" x="901"/><use href="#c101" x="1296"/><use href="#c101" x="1954"/><use href="#c110" x="2612"/></g>
+</svg>

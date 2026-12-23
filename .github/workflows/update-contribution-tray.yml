@@ -1,0 +1,60 @@
+name: Update contribution tray
+
+on:
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+jobs:
+  update-tray:
+    # Issues with any other title never start this job. The script checks the title again, letter for letter.
+    if: github.event_name != 'issues' || contains(fromJSON('["Drop a blue ball", "Drop a green ball", "Drop a violet ball"]'), github.event.issue.title)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      issues: write
+    # One run at a time. Every run handles all open requests, so one that fails or is skipped is repaired by the next.
+    concurrency:
+      group: contribution-tray
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # the newest files, not the ones from when this run joined the line
+          ref: ${{ github.ref_name }}
+
+      - name: Draw the tray
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh issue list --state open --limit 100 --json number,title,author > "$RUNNER_TEMP/requests.json"
+          python3 update-tray.py "$RUNNER_TEMP/requests.json"
+
+      - name: Save the new pictures
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pictures/tray-night.svg pictures/tray-morning.svg visitor-balls.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed since the last run."
+            exit 0
+          fi
+          git commit -m "Update the contribution tray"
+          git pull --rebase
+          git push
+
+      - name: Thank the visitors and close their issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          while read -r number color; do
+            gh issue close "$number" --comment "Your $color ball is in the tray. It shows up on the profile page in a few minutes. Thanks for stopping by!" < /dev/null || failed=1
+            sleep 1
+          done < "$RUNNER_TEMP/requests.json.done"
+          [ -z "$failed" ]     # one request that cannot be closed must not hold up the others
